@@ -6,6 +6,7 @@
       {
         "id": "82e11e89eee0a3a2",
         "type": "tabs",
+        "dimension": 57.89473684210527,
         "children": [
           {
             "id": "62b56999a265af37",
@@ -13,31 +14,122 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "OVERVIEW.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OVERVIEW"
+            }
+          },
+          {
+            "id": "068e0e607d33d5cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Portfolio Project/Scroll Animations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "Scroll Animations"
+            }
+          },
+          {
+            "id": "e5245d1d9478fa76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Portfolio Project/Component Architecture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Component Architecture"
+            }
+          },
+          {
+            "id": "6b26bd00076f1e32",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Portfolio Project/Custom Hooks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Custom Hooks"
+            }
+          },
+          {
+            "id": "b158a83b2d2cf830",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Portfolio Project/Responsive Design Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Responsive Design Notes"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       },
       {
         "id": "8ffb75a48196398a",
         "type": "tabs",
+        "dimension": 42.10526315789473,
         "children": [
           {
             "id": "a38c727ccd094bf5",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Portfolio Project/Scroll Animations.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scroll Animations"
+            }
+          },
+          {
+            "id": "8cc1edb86dde0f2a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Portfolio Project/# Portfolio V2 Deployment Lesson.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "# Portfolio V2 Deployment Lesson"
+            }
+          },
+          {
+            "id": "efd1da1f43734167",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Portfolio Project/# Smooth Scroll Navigation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "# Smooth Scroll Navigation"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -94,7 +186,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "5ff59f153a83e79a",
@@ -110,7 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welcome.md",
+                "file": "REACT_CONCEPTS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +212,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Welcome"
+              "title": "Backlinks for REACT_CONCEPTS"
             }
           },
           {
@@ -129,12 +221,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welcome.md",
+                "file": "REACT_CONCEPTS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Welcome"
+              "title": "Outgoing links from REACT_CONCEPTS"
             }
           },
           {
@@ -172,13 +264,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "REACT_CONCEPTS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Welcome"
+              "title": "Outline of REACT_CONCEPTS"
             }
           }
         ]
@@ -199,24 +291,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "62b56999a265af37",
+  "active": "0c5de08d7dec4382",
   "lastOpenFiles": [
-    "STUDY_PLAN.md",
-    "REDUX_GUIDE.md",
+    "Portfolio Project/# Portfolio V2 Deployment Lesson.md",
+    "Portfolio Project/# Smooth Scroll Navigation.md",
+    "Portfolio Project/Scroll Animations.md",
+    "Portfolio Project/Component Architecture.md",
+    "OVERVIEW.md",
+    "Portfolio Project/Responsive Design Notes.md",
+    "Portfolio Project/Custom Hooks.md",
+    "Portfolio Project",
     "README.md",
+    "STUDY_PLAN.md",
+    "LIFECYCLE_GUIDE.md",
+    "LEARNING_ROADMAP.md",
+    "REACT_CONCEPTS.md",
+    "REACT_QUERY_GUIDE.md",
+    "NEXTJS_BRIDGE.md",
+    "INTERVIEW_PREP.md",
+    "DAILY_LOG.md",
+    "Welcome.md",
+    "REDUX_GUIDE.md",
     "REACT_TESTING_GUIDE.md",
     "REACT_ROUTER_GUIDE.md",
     "REACT_RENDERING_GUIDE.md",
-    "REACT_QUERY_GUIDE.md",
     "REACT_PATTERNS.md",
-    "REACT_CONCEPTS.md",
-    "PROJECT_ARCHITECTURE.md",
-    "OVERVIEW.md",
-    "NEXTJS_BRIDGE.md",
-    "LIFECYCLE_GUIDE.md",
-    "LEARNING_ROADMAP.md",
-    "INTERVIEW_PREP.md",
-    "DAILY_LOG.md",
-    "Welcome.md"
+    "PROJECT_ARCHITECTURE.md"
   ]
 }
